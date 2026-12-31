@@ -1,0 +1,44 @@
+{
+  "name": "hamyar-amoozesh",
+  "version": "0.1.0",
+  "description": "MCP server that helps Persian speakers learn AI and prepare for AI certifications: fetches lessons from official learning sites, prepares them for Persian translation, explains technical terms and builds practice quizzes.",
+  "type": "module",
+  "bin": {
+    "hamyar-amoozesh": "src/index.js"
+  },
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/lib.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "persian",
+    "farsi",
+    "ai-certification",
+    "translation",
+    "claude-code",
+    "opencode",
+    "codex",
+    "deepseek"
+  ],
+  "author": "mehrzero",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codedast/hamyar-amoozesh.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  }
+}
